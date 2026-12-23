@@ -1,11 +1,9 @@
 
 # Hi, I'm Emmanuel 👋
 
-## Entry-Level Logistics Analyst | Supply Chain Analytics | Operational Insights
-
 I use logistics data to understand delivery performance, inventory movements, and freight costs, then turn analytical findings into practical operational recommendations.
 
-I am building a portfolio of end-to-end logistics and supply chain analytics projects that connect business questions with data preparation, SQL analysis, dashboard development, and clear stakeholder recommendations.
+I am building a portfolio of end-to-end logistics analytics projects that connect business questions with data preparation, SQL analysis, dashboard development, and clear stakeholder recommendations.
 
 ---
 
@@ -18,7 +16,6 @@ I am seeking an entry-level Logistics Analyst role in Melbourne, Victoria, withi
 - Distribution
 - Warehousing
 - Third-party logistics
-- Supply chain operations
 
 I am particularly interested in opportunities where I can combine logistics knowledge, data analysis, reporting, and operational problem-solving.
 
@@ -57,7 +54,6 @@ The project will include:
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
   <img src="https://img.shields.io/badge/Google_BigQuery-4285F4?style=for-the-badge&logo=googlebigquery&logoColor=white" alt="Google BigQuery">
 </p>
-
 ---
 
 ## 📊 Logistics KPIs I Analyse
@@ -74,60 +70,6 @@ The project will include:
 - Inventory movements
 - Warehouse performance
 - Distribution performance
-
----
-
-## 📁 Portfolio Projects
-
-### 1. Logistics Delivery Performance Analysis
-
-An end-to-end case study analysing delivery reliability, in-full performance, freight costs, and delay reasons.
-
-**Planned tools:** Excel, SQL, PostgreSQL, Power Query, DAX, Power BI, Python, and Google BigQuery.
-
-**Planned outputs:**
-
-- Excel scorecard
-- SQL analysis
-- Data-cleaning workflow
-- Power Query transformations
-- DAX measures
-- Power BI dashboard
-- Business recommendations
-
-**Status:** Coming soon
-
----
-
-### 2. Warehouse Fulfilment Analytics
-
-Analysis of picking, packing, order fulfilment, warehouse productivity, and operational delays.
-
-**Status:** Planned
-
----
-
-### 3. Inventory Replenishment Analysis
-
-Analysis of stock movements, demand patterns, replenishment decisions, stockouts, and inventory availability.
-
-**Status:** Planned
-
----
-
-### 4. Transport Capacity and Freight Cost Analysis
-
-Analysis of vehicle capacity, route utilisation, shipment costs, transport efficiency, and cost-saving opportunities.
-
-**Status:** Planned
-
----
-
-### 5. Supplier and Purchase Order Performance
-
-Analysis of supplier delivery reliability, purchase order delays, lead times, and inbound supply performance.
-
-**Status:** Planned
 
 ---
 
@@ -179,6 +121,7 @@ The project includes an Excel scorecard, validated SQL queries, Power Query tran
 I am seeking an entry-level Logistics Analyst role in Melbourne within freight, transport, distribution, warehousing, or third-party logistics.
 
 Tools: Excel | SQL | Power Query | DAX | Power BI | Google BigQuery | PostgreSQL.
+-->
 
 <!--
 **emmany/emmany** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
