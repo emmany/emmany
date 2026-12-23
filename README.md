@@ -92,3 +92,8 @@ Business Insights
       ↓
 Operational Recommendations
 
+📫 Connect With Me
+
+- LinkedIn:(https://www.linkedin.com/in/emmanuel-b-tshibangu-8360a4447)
+- Location: Melbourne, Victoria, Australia
+
